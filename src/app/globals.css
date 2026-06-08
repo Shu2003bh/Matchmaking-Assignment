@@ -132,6 +132,24 @@
 @theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  /* Define custom slate shades */
+  --color-slate-55: #f1f5f9;
+  --color-slate-150: #e2e8f0;
+  --color-slate-205: #cbd5e1;
+  --color-slate-350: #94a3b8;
+  --color-slate-450: #64748b;
+  --color-slate-650: #475569;
+  --color-slate-705: #334155;
+  --color-slate-805: #1e293b;
+  --color-slate-850: #0f172a;
+
+  /* Define custom rose shades */
+  --color-rose-250: #fda4af;
+  --color-rose-405: #fb7185;
+  --color-rose-450: #f43f5e;
+  --color-rose-650: #be123c;
+  --color-rose-750: #9f1239;
 }
 
 body {

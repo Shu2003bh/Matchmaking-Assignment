@@ -137,7 +137,7 @@ export default function LoginPage() {
                     value={username}
                     onChange={(e) => setUsername(e.target.value)}
                     placeholder="Matchmaker Admin"
-                    className="block w-full rounded-2xl border border-slate-800 bg-slate-950/60 py-3.5 pl-11 pr-4 text-base text-slate-150 placeholder-slate-650 shadow-sm focus:border-rose-500 focus:outline-none focus:ring-1 focus:ring-rose-500 transition duration-200"
+                    className="block w-full rounded-2xl border border-slate-800 bg-slate-950/60 py-3.5 pl-11 pr-4 text-base text-slate-100 placeholder-slate-500 shadow-sm focus:border-rose-500 focus:outline-none focus:ring-1 focus:ring-rose-500 transition duration-200"
                   />
                 </div>
               </div>
@@ -156,7 +156,7 @@ export default function LoginPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="block w-full rounded-2xl border border-slate-800 bg-slate-950/60 py-3.5 pl-11 pr-4 text-base text-slate-150 placeholder-slate-650 shadow-sm focus:border-rose-500 focus:outline-none focus:ring-1 focus:ring-rose-500 transition duration-200"
+                    className="block w-full rounded-2xl border border-slate-800 bg-slate-950/60 py-3.5 pl-11 pr-4 text-base text-slate-100 placeholder-slate-500 shadow-sm focus:border-rose-500 focus:outline-none focus:ring-1 focus:ring-rose-500 transition duration-200"
                   />
                 </div>
               </div>
@@ -192,9 +192,9 @@ export default function LoginPage() {
             </form>
           </div>
 
-          <div className="rounded-2xl bg-slate-900/20 border border-slate-850 p-4 text-center">
+          <div className="rounded-2xl bg-slate-900/20 border border-slate-800 p-4 text-center">
             <p className="text-xs text-slate-500">
-              Demo Credentials: <span className="font-semibold text-rose-400">Matchmaker Admin</span> / Password: <span className="font-semibold text-rose-450">Password</span>
+              Demo Credentials: <span className="font-semibold text-rose-400">Matchmaker Admin</span> / Password: <span className="font-semibold text-rose-400">Password</span>
             </p>
           </div>
         </div>
