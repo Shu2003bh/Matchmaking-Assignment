@@ -1,26 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0f172a;
 }
 
-@theme inline {
+.dark {
+  --background: #0a0e1a;
+  --foreground: #f8fafc;
+}
+
+/* Global background overrides for light classes in dark mode */
+.dark body, 
+.dark .bg-slate-50,
+.dark .bg-slate-50\/50,
+.dark .bg-slate-55,
+.dark .bg-slate-100 {
+  background-color: #0a0e1a !important;
+}
+
+.dark .bg-white,
+.dark .bg-slate-50\/30 {
+  background-color: #131a2c !important;
+}
+
+.dark .bg-rose-50\/20,
+.dark .bg-rose-50\/30 {
+  background-color: rgba(244, 63, 94, 0.1) !important;
+}
+
+/* Dark mode premium badge overrides */
+.dark .bg-emerald-50 { background-color: rgba(16, 185, 129, 0.15) !important; }
+.dark .text-emerald-700 { color: #34d399 !important; }
+.dark .border-emerald-200 { border-color: rgba(16, 185, 129, 0.3) !important; }
+
+.dark .bg-amber-50 { background-color: rgba(245, 158, 11, 0.15) !important; }
+.dark .text-amber-700 { color: #fbbf24 !important; }
+.dark .border-amber-200 { border-color: rgba(245, 158, 11, 0.3) !important; }
+
+.dark .bg-purple-50 { background-color: rgba(139, 92, 246, 0.15) !important; }
+.dark .text-purple-700 { color: #a78bfa !important; }
+.dark .border-purple-200 { border-color: rgba(139, 92, 246, 0.3) !important; }
+
+.dark .bg-blue-50 { background-color: rgba(59, 130, 246, 0.15) !important; }
+.dark .text-blue-700 { color: #60a5fa !important; }
+.dark .border-blue-200 { border-color: rgba(59, 130, 246, 0.3) !important; }
+
+.dark .bg-indigo-50 { background-color: rgba(99, 102, 241, 0.15) !important; }
+.dark .text-indigo-700 { color: #818cf8 !important; }
+.dark .border-indigo-200 { border-color: rgba(99, 102, 241, 0.3) !important; }
+
+.dark .bg-teal-50 { background-color: rgba(20, 184, 166, 0.15) !important; }
+.dark .text-teal-700 { color: #2dd4bf !important; }
+.dark .border-teal-200 { border-color: rgba(20, 184, 166, 0.3) !important; }
+
+.dark .bg-rose-50 { background-color: rgba(244, 63, 94, 0.15) !important; }
+.dark .text-rose-700 { color: #fb7185 !important; }
+.dark .border-rose-200 { border-color: rgba(244, 63, 94, 0.3) !important; }
+
+/* Global border overrides for light classes in dark mode */
+.dark .border-slate-200,
+.dark .border-slate-200\/80,
+.dark .border-slate-200\/60,
+.dark .border-slate-150,
+.dark .border-slate-100 {
+  border-color: #1e293b !important;
+}
+
+/* Global text color overrides for light classes in dark mode */
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700 {
+  color: #f8fafc !important;
+}
+
+.dark .text-slate-650,
+.dark .text-slate-600,
+.dark .text-slate-500 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+/* Form inputs overrides */
+.dark input[type="text"],
+.dark input[type="number"],
+.dark input[type="password"],
+.dark select,
+.dark textarea {
+  background-color: #131a2c !important;
+  color: #f8fafc !important;
+  border-color: #1e293b !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  background-color: #0a0e1a !important;
+}
+
+/* Hover and specific backgrounds override */
+.dark tr {
+  border-color: #1e293b !important;
+}
+
+.dark tr:hover {
+  background-color: rgba(30, 41, 59, 0.4) !important;
+}
+
+.dark thead.bg-slate-50,
+.dark thead {
+  background-color: #131a2c !important;
+  border-color: #1e293b !important;
+}
+
+.dark thead th {
+  color: #94a3b8 !important;
+}
+
+/* Header component override */
+.dark header.bg-white\/80 {
+  background-color: rgba(10, 14, 26, 0.8) !important;
+  border-color: #1e293b !important;
+}
+
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Outfit', system-ui, -apple-system, sans-serif !important;
+}
+
+/* Custom premium transitions & animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes float-reverse {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(15px) rotate(-5deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: float-reverse 8s ease-in-out infinite;
+}
+
+/* 3D Card Perspective and Shadows */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.tilt-card {
+  transform: rotateX(6deg) rotateY(-6deg) translateZ(0);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s;
+  backface-visibility: hidden;
+}
+
+.tilt-card:hover {
+  transform: rotateX(2deg) rotateY(-2deg) translateZ(15px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 40px rgba(244, 63, 94, 0.15);
+}
+
+.btn-3d {
+  box-shadow: 0 4px 0 #9f1239; /* Solid 3D edge under the button */
+  transition: all 0.1s ease-in-out;
+}
+
+.btn-3d:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #9f1239;
 }

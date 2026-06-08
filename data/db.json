@@ -1,0 +1,7052 @@
+{
+  "customers": [
+    {
+      "id": "cust-1",
+      "firstName": "Aarav",
+      "lastName": "Kapoor",
+      "gender": "Male",
+      "dob": "1996-11-28",
+      "age": 30,
+      "height": 176,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "aarav.kapoor@example.com",
+      "phone": "+91 97058 99323",
+      "undergradCollege": "BITS Pilani",
+      "degree": "MBBS",
+      "company": "Google",
+      "designation": "Architect",
+      "incomeLPA": 39,
+      "siblings": "None (Only child)",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "English",
+        "Malayalam",
+        "Tamil"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Playing Squash",
+        "World Traveling",
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Art & Culture"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/1.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Noida"
+      ],
+      "preferredAgeMin": 24,
+      "preferredAgeMax": 31,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-2",
+      "firstName": "Vihaan",
+      "lastName": "Singhal",
+      "gender": "Male",
+      "dob": "1990-05-13",
+      "age": 36,
+      "height": 186,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "vihaan.singhal@example.com",
+      "phone": "+91 91527 22313",
+      "undergradCollege": "VIT Vellore",
+      "degree": "L.L.M.",
+      "company": "McKinsey & Company",
+      "designation": "Marketing Director",
+      "incomeLPA": 96,
+      "siblings": "2 elder sisters",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Malayalam"
+      ],
+      "religion": "Hindu",
+      "caste": "Iyengar",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Creative Writing",
+        "Hiking & Trekking",
+        "Wine Tasting",
+        "Salsa Dancing"
+      ],
+      "interests": [
+        "Food & Dining"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/2.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Noida"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Lawyer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-3",
+      "firstName": "Aditya",
+      "lastName": "Naidu",
+      "gender": "Male",
+      "dob": "1992-11-07",
+      "age": 34,
+      "height": 181,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "aditya.naidu@example.com",
+      "phone": "+91 96954 51386",
+      "undergradCollege": "NIT Trichy",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "Amazon",
+      "designation": "Cardiologist",
+      "incomeLPA": 100,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali",
+        "Kannada",
+        "Marathi"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Never",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Yoga & Meditation",
+        "Reading History"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Finance & Investing",
+        "Modern Architecture"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/3.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-4",
+      "firstName": "Arjun",
+      "lastName": "Gill",
+      "gender": "Male",
+      "dob": "1990-01-08",
+      "age": 36,
+      "height": 169,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "arjun.gill@example.com",
+      "phone": "+91 92679 11448",
+      "undergradCollege": "IIT Madras",
+      "degree": "M.A. in Economics",
+      "company": "McKinsey & Company",
+      "designation": "Tech Lead",
+      "incomeLPA": 116,
+      "siblings": "1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Scuba Diving"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Fitness & Wellness",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ENFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/4.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Doctor",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-5",
+      "firstName": "Reyansh",
+      "lastName": "Chatterjee",
+      "gender": "Male",
+      "dob": "2003-09-27",
+      "age": 23,
+      "height": 179,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "reyansh.chatterjee@example.com",
+      "phone": "+91 91797 99824",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "M.A. in Economics",
+      "company": "Adobe",
+      "designation": "Marketing Director",
+      "incomeLPA": 12,
+      "siblings": "2 elder sisters",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Gujarati"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Reading History",
+        "Astronomy",
+        "Playing Tennis",
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Modern Architecture",
+        "Psychology",
+        "Food & Dining",
+        "Cinema & Theatre"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/5.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 24,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-6",
+      "firstName": "Muhammad",
+      "lastName": "Bhasin",
+      "gender": "Male",
+      "dob": "1997-02-21",
+      "age": 29,
+      "height": 180,
+      "country": "India",
+      "city": "Noida",
+      "email": "muhammad.bhasin@example.com",
+      "phone": "+91 97888 55551",
+      "undergradCollege": "NIT Trichy",
+      "degree": "M.D. in Pediatrics",
+      "company": "Self-Employed (Startup)",
+      "designation": "Cardiologist",
+      "incomeLPA": 36,
+      "siblings": "2 elder sisters",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling"
+      ],
+      "interests": [
+        "Philosophy",
+        "Food & Dining",
+        "Sustainability"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/6.jpg",
+      "preferredCities": [
+        "Noida",
+        "Chennai"
+      ],
+      "preferredAgeMin": 23,
+      "preferredAgeMax": 30,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Doctor",
+        "Finance Professional",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-7",
+      "firstName": "Sai",
+      "lastName": "Goel",
+      "gender": "Male",
+      "dob": "2001-09-07",
+      "age": 25,
+      "height": 186,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "sai.goel@example.com",
+      "phone": "+91 96737 25105",
+      "undergradCollege": "SRM University",
+      "degree": "MBA in Marketing",
+      "company": "Tata Consultancy Services",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 13,
+      "siblings": "None (Only child)",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religion": "Hindu",
+      "caste": "Khatri",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Playing Tennis",
+        "Gardening"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Self-improvement",
+        "Art & Culture"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/7.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Pune"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 26,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Lawyer",
+        "Management Consultant",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-8",
+      "firstName": "Krishna",
+      "lastName": "Aggarwal",
+      "gender": "Male",
+      "dob": "1989-09-07",
+      "age": 37,
+      "height": 188,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "krishna.aggarwal@example.com",
+      "phone": "+91 94826 44530",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "M.D. in Cardiology",
+      "company": "Self-Employed (Startup)",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 76,
+      "siblings": "None (Only child)",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "Christian",
+      "caste": "Syrian Christian",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Gardening",
+        "Playing Squash"
+      ],
+      "interests": [
+        "Self-improvement",
+        "Sustainability"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/8.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Product Manager",
+        "Management Consultant",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-9",
+      "firstName": "Ishaan",
+      "lastName": "Pillai",
+      "gender": "Male",
+      "dob": "1993-12-06",
+      "age": 33,
+      "height": 170,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "ishaan.pillai@example.com",
+      "phone": "+91 99641 17524",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "MBA in Marketing",
+      "company": "Self-Employed (Startup)",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 100,
+      "siblings": "1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Running Marathons"
+      ],
+      "interests": [
+        "Fitness & Wellness",
+        "Astrophysics"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/9.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-10",
+      "firstName": "Shaurya",
+      "lastName": "Bansal",
+      "gender": "Male",
+      "dob": "1992-05-25",
+      "age": 34,
+      "height": 168,
+      "country": "India",
+      "city": "Noida",
+      "email": "shaurya.bansal@example.com",
+      "phone": "+91 92878 79110",
+      "undergradCollege": "IIT Madras",
+      "degree": "L.L.B.",
+      "company": "Meta",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 60,
+      "siblings": "1 younger sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Hindi",
+        "Kannada"
+      ],
+      "religion": "Sikh",
+      "caste": "Ramgarhia",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Astronomy",
+        "Hiking & Trekking",
+        "Yoga & Meditation",
+        "Oil Painting"
+      ],
+      "interests": [
+        "Astrophysics",
+        "Art & Culture"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/10.jpg",
+      "preferredCities": [
+        "Noida",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Management Consultant",
+        "Product Manager",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-11",
+      "firstName": "Aryan",
+      "lastName": "Aggarwal",
+      "gender": "Male",
+      "dob": "1991-06-28",
+      "age": 35,
+      "height": 183,
+      "country": "India",
+      "city": "Pune",
+      "email": "aryan.aggarwal@example.com",
+      "phone": "+91 93822 93131",
+      "undergradCollege": "Anna University",
+      "degree": "B.Tech in Computer Science",
+      "company": "ICICI Bank",
+      "designation": "Cardiologist",
+      "incomeLPA": 106,
+      "siblings": "2 elder sisters",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Gujarati",
+        "Bengali"
+      ],
+      "religion": "Jain",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Creative Writing",
+        "Hiking & Trekking",
+        "Playing Squash",
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "History & Museums",
+        "Astrophysics",
+        "Art & Culture",
+        "Self-improvement"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/11.jpg",
+      "preferredCities": [
+        "Pune",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-12",
+      "firstName": "Kabir",
+      "lastName": "Sharma",
+      "gender": "Male",
+      "dob": "1992-05-01",
+      "age": 34,
+      "height": 184,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "kabir.sharma@example.com",
+      "phone": "+91 92277 53154",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "MBA in Finance",
+      "company": "Microsoft",
+      "designation": "Pediatrician",
+      "incomeLPA": 59,
+      "siblings": "None (Only child)",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Sikh",
+      "caste": "Khatri",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Reading History"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Self-improvement"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/12.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Noida"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-13",
+      "firstName": "Rohan",
+      "lastName": "Sodhi",
+      "gender": "Male",
+      "dob": "1989-11-23",
+      "age": 37,
+      "height": 185,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "rohan.sodhi@example.com",
+      "phone": "+91 94096 24253",
+      "undergradCollege": "Manipal Institute of Technology",
+      "degree": "B.Tech in Computer Science",
+      "company": "AZB & Partners",
+      "designation": "Senior Software Engineer",
+      "incomeLPA": 73,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Christian",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "World Traveling",
+        "Classical Music",
+        "Photography",
+        "Reading History"
+      ],
+      "interests": [
+        "History & Museums",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/13.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-14",
+      "firstName": "Aniket",
+      "lastName": "Srivastava",
+      "gender": "Male",
+      "dob": "1988-04-03",
+      "age": 38,
+      "height": 177,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "aniket.srivastava@example.com",
+      "phone": "+91 94857 62861",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "B.Tech in Electronics",
+      "company": "Razorpay",
+      "designation": "Data Scientist",
+      "incomeLPA": 115,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali",
+        "Hindi"
+      ],
+      "religion": "Hindu",
+      "caste": "Arora",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Playing Keyboard",
+        "Scuba Diving",
+        "Astronomy",
+        "Gourmet Cooking"
+      ],
+      "interests": [
+        "Sustainability",
+        "Psychology",
+        "Startups & Business",
+        "Modern Architecture"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/14.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Chennai"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-15",
+      "firstName": "Rahul",
+      "lastName": "Rao",
+      "gender": "Male",
+      "dob": "2000-01-28",
+      "age": 26,
+      "height": 187,
+      "country": "India",
+      "city": "Noida",
+      "email": "rahul.rao@example.com",
+      "phone": "+91 96926 53593",
+      "undergradCollege": "Columbia University",
+      "degree": "M.A. in Economics",
+      "company": "ICICI Bank",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 14,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Telugu",
+        "English"
+      ],
+      "religion": "Hindu",
+      "caste": "Kayastha",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "World Traveling",
+        "Photography",
+        "Hiking & Trekking",
+        "Classical Music"
+      ],
+      "interests": [
+        "Art & Culture",
+        "History & Museums",
+        "Philosophy"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/15.jpg",
+      "preferredCities": [
+        "Noida",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 27,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-16",
+      "firstName": "Dev",
+      "lastName": "Grover",
+      "gender": "Male",
+      "dob": "2001-05-17",
+      "age": 25,
+      "height": 184,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "dev.grover@example.com",
+      "phone": "+91 91353 54206",
+      "undergradCollege": "NIT Trichy",
+      "degree": "MBA in Finance",
+      "company": "ICICI Bank",
+      "designation": "Tech Lead",
+      "incomeLPA": 18,
+      "siblings": "1 elder brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Malayalam",
+        "Marathi"
+      ],
+      "religion": "Christian",
+      "caste": "Roman Catholic",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Playing Keyboard",
+        "World Traveling"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Finance & Investing",
+        "Astrophysics",
+        "Food & Dining"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/16.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 26,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-17",
+      "firstName": "Sameer",
+      "lastName": "Mehta",
+      "gender": "Male",
+      "dob": "1989-09-01",
+      "age": 37,
+      "height": 175,
+      "country": "India",
+      "city": "Noida",
+      "email": "sameer.mehta@example.com",
+      "phone": "+91 98324 12764",
+      "undergradCollege": "Delhi University",
+      "degree": "B.Com (Hons)",
+      "company": "HDFC Bank",
+      "designation": "Product Manager",
+      "incomeLPA": 76,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Photography"
+      ],
+      "interests": [
+        "History & Museums"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/17.jpg",
+      "preferredCities": [
+        "Noida",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-18",
+      "firstName": "Vikram",
+      "lastName": "Venkat",
+      "gender": "Male",
+      "dob": "1988-11-27",
+      "age": 38,
+      "height": 169,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "vikram.venkat@example.com",
+      "phone": "+91 95121 23081",
+      "undergradCollege": "BITS Pilani",
+      "degree": "MBA in Finance",
+      "company": "Tata Consultancy Services",
+      "designation": "HR Business Partner",
+      "incomeLPA": 92,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Astronomy",
+        "Playing Keyboard",
+        "World Traveling"
+      ],
+      "interests": [
+        "History & Museums"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/18.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Product Manager",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-19",
+      "firstName": "Rishi",
+      "lastName": "Goel",
+      "gender": "Male",
+      "dob": "2000-02-15",
+      "age": 26,
+      "height": 172,
+      "country": "India",
+      "city": "Pune",
+      "email": "rishi.goel@example.com",
+      "phone": "+91 97540 72238",
+      "undergradCollege": "Stanford University",
+      "degree": "M.D. in Cardiology",
+      "company": "Infosys",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 14,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Tamil"
+      ],
+      "religion": "Christian",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Occasionally",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "History & Museums",
+        "Finance & Investing",
+        "Astrophysics"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/19.jpg",
+      "preferredCities": [
+        "Pune",
+        "Noida"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 27,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-20",
+      "firstName": "Karan",
+      "lastName": "Choudhury",
+      "gender": "Male",
+      "dob": "1992-02-23",
+      "age": 34,
+      "height": 183,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "karan.choudhury@example.com",
+      "phone": "+91 93527 13256",
+      "undergradCollege": "NIT Trichy",
+      "degree": "M.D. in Pediatrics",
+      "company": "PwC",
+      "designation": "Research Scientist",
+      "incomeLPA": 48,
+      "siblings": "2 elder sisters",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Hindi",
+        "Marathi"
+      ],
+      "religion": "Christian",
+      "caste": "Syrian Christian",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Running Marathons",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "History & Museums",
+        "Fitness & Wellness",
+        "Cinema & Theatre",
+        "Philosophy"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/20.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Doctor",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-21",
+      "firstName": "Amit",
+      "lastName": "Iyer",
+      "gender": "Male",
+      "dob": "1988-02-23",
+      "age": 38,
+      "height": 168,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "amit.iyer@example.com",
+      "phone": "+91 94448 24904",
+      "undergradCollege": "BITS Pilani",
+      "degree": "L.L.M.",
+      "company": "Tata Consultancy Services",
+      "designation": "Cardiologist",
+      "incomeLPA": 48,
+      "siblings": "2 elder sisters",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Photography",
+        "Gourmet Cooking"
+      ],
+      "interests": [
+        "Psychology"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/21.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Chennai"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Management Consultant",
+        "Doctor",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-22",
+      "firstName": "Deepak",
+      "lastName": "Aggarwal",
+      "gender": "Male",
+      "dob": "2002-04-28",
+      "age": 24,
+      "height": 185,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "deepak.aggarwal@example.com",
+      "phone": "+91 98912 83483",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "B.Com (Hons)",
+      "company": "Infosys",
+      "designation": "Cardiologist",
+      "incomeLPA": 8,
+      "siblings": "1 elder brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Tamil",
+        "Marathi"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Astronomy"
+      ],
+      "interests": [
+        "Sustainability",
+        "Food & Dining",
+        "Philosophy"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/22.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 25,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-23",
+      "firstName": "Sanjay",
+      "lastName": "Shetty",
+      "gender": "Male",
+      "dob": "1993-07-14",
+      "age": 33,
+      "height": 169,
+      "country": "India",
+      "city": "Chennai",
+      "email": "sanjay.shetty@example.com",
+      "phone": "+91 99704 88701",
+      "undergradCollege": "Stanford University",
+      "degree": "B.Arch",
+      "company": "Microsoft",
+      "designation": "Research Scientist",
+      "incomeLPA": 47,
+      "siblings": "None (Only child)",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Marathi",
+        "Punjabi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "World Traveling",
+        "Classical Music",
+        "Volunteering"
+      ],
+      "interests": [
+        "Sustainability",
+        "Finance & Investing",
+        "Philosophy"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/23.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Noida"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Lawyer",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-24",
+      "firstName": "Manish",
+      "lastName": "Singh",
+      "gender": "Male",
+      "dob": "1994-07-07",
+      "age": 32,
+      "height": 178,
+      "country": "India",
+      "city": "Pune",
+      "email": "manish.singh@example.com",
+      "phone": "+91 98746 51396",
+      "undergradCollege": "NIT Trichy",
+      "degree": "Dual Degree (B.Tech + M.Tech)",
+      "company": "Apollo Hospitals",
+      "designation": "HR Business Partner",
+      "incomeLPA": 42,
+      "siblings": "1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Sikh",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Reading History",
+        "Photography"
+      ],
+      "interests": [
+        "Finance & Investing",
+        "Art & Culture",
+        "Psychology",
+        "Astrophysics"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/24.jpg",
+      "preferredCities": [
+        "Pune",
+        "Noida"
+      ],
+      "preferredAgeMin": 26,
+      "preferredAgeMax": 33,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-25",
+      "firstName": "Piyush",
+      "lastName": "Subramanian",
+      "gender": "Male",
+      "dob": "2003-03-27",
+      "age": 23,
+      "height": 181,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "piyush.subramanian@example.com",
+      "phone": "+91 96737 52667",
+      "undergradCollege": "VIT Vellore",
+      "degree": "MBA in Marketing",
+      "company": "Flipkart",
+      "designation": "Engineering Manager",
+      "incomeLPA": 18,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu",
+        "Tamil",
+        "Malayalam"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Astronomy",
+        "Yoga & Meditation",
+        "Playing Keyboard",
+        "Running Marathons"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Startups & Business"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/25.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 24,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Management Consultant",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-26",
+      "firstName": "Varun",
+      "lastName": "Malhotra",
+      "gender": "Male",
+      "dob": "1991-03-13",
+      "age": 35,
+      "height": 171,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "varun.malhotra@example.com",
+      "phone": "+91 95241 79313",
+      "undergradCollege": "IIT Madras",
+      "degree": "MBA in Finance",
+      "company": "Infosys",
+      "designation": "Marketing Director",
+      "incomeLPA": 91,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu",
+        "Tamil",
+        "Punjabi"
+      ],
+      "religion": "Christian",
+      "caste": "Protestant",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Running Marathons",
+        "Scuba Diving"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/26.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-27",
+      "firstName": "Alok",
+      "lastName": "Choudhury",
+      "gender": "Male",
+      "dob": "2003-07-16",
+      "age": 23,
+      "height": 187,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "alok.choudhury@example.com",
+      "phone": "+91 97558 93877",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "M.D. in Pediatrics",
+      "company": "Goldman Sachs",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 16,
+      "siblings": "1 younger sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu",
+        "Kannada",
+        "Gujarati"
+      ],
+      "religion": "Jain",
+      "caste": "Agarwal",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Photography",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Philosophy",
+        "Art & Culture",
+        "Self-improvement"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/27.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 24,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-28",
+      "firstName": "Abhishek",
+      "lastName": "Sen",
+      "gender": "Male",
+      "dob": "1999-04-27",
+      "age": 27,
+      "height": 180,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "abhishek.sen@example.com",
+      "phone": "+91 99514 45840",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "B.Com (Hons)",
+      "company": "Amazon",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 17,
+      "siblings": "None (Only child)",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Bengali",
+        "Telugu"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Classical Music",
+        "Playing Keyboard",
+        "Oil Painting"
+      ],
+      "interests": [
+        "Modern Architecture"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/28.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 28,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Product Manager",
+        "Management Consultant",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-29",
+      "firstName": "Gaurav",
+      "lastName": "Jain",
+      "gender": "Male",
+      "dob": "1988-03-11",
+      "age": 38,
+      "height": 183,
+      "country": "India",
+      "city": "Chennai",
+      "email": "gaurav.jain@example.com",
+      "phone": "+91 96975 95673",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "B.Com (Hons)",
+      "company": "ICICI Bank",
+      "designation": "Management Consultant",
+      "incomeLPA": 103,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Muslim",
+      "caste": "Sunni",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Playing Keyboard",
+        "Oil Painting",
+        "Wine Tasting"
+      ],
+      "interests": [
+        "Modern Architecture",
+        "Self-improvement",
+        "Psychology",
+        "Astrophysics"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/29.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-30",
+      "firstName": "Siddharth",
+      "lastName": "Pillai",
+      "gender": "Male",
+      "dob": "1993-03-16",
+      "age": 33,
+      "height": 184,
+      "country": "India",
+      "city": "Chennai",
+      "email": "siddharth.pillai@example.com",
+      "phone": "+91 96461 23653",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "M.D. in Cardiology",
+      "company": "AZB & Partners",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 47,
+      "siblings": "1 younger sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Tamil"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Creative Writing"
+      ],
+      "interests": [
+        "Art & Culture"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/30.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-31",
+      "firstName": "Mayank",
+      "lastName": "Aggarwal",
+      "gender": "Male",
+      "dob": "2003-10-04",
+      "age": 23,
+      "height": 178,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "mayank.aggarwal@example.com",
+      "phone": "+91 91663 54091",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "MBA in Marketing",
+      "company": "Razorpay",
+      "designation": "Tech Lead",
+      "incomeLPA": 13,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Gujarati",
+        "Tamil"
+      ],
+      "religion": "Hindu",
+      "caste": "Nair",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Yoga & Meditation",
+        "Gardening",
+        "Playing Squash",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Sustainability",
+        "Food & Dining"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/31.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 24,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-32",
+      "firstName": "Harsh",
+      "lastName": "Malhotra",
+      "gender": "Male",
+      "dob": "1998-11-23",
+      "age": 28,
+      "height": 178,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "harsh.malhotra@example.com",
+      "phone": "+91 93650 69969",
+      "undergradCollege": "IIT Delhi",
+      "degree": "Ph.D. in Data Science",
+      "company": "Goldman Sachs",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 35,
+      "siblings": "None (Only child)",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Playing Squash"
+      ],
+      "interests": [
+        "Psychology",
+        "Self-improvement"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/32.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Doctor",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-33",
+      "firstName": "Tushar",
+      "lastName": "Iyer",
+      "gender": "Male",
+      "dob": "2001-02-22",
+      "age": 25,
+      "height": 183,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "tushar.iyer@example.com",
+      "phone": "+91 91267 89911",
+      "undergradCollege": "Anna University",
+      "degree": "MBA in Marketing",
+      "company": "PwC",
+      "designation": "Engineering Manager",
+      "incomeLPA": 13,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Hindi",
+        "Kannada"
+      ],
+      "religion": "Sikh",
+      "caste": "Jat",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Playing Tennis",
+        "Yoga & Meditation",
+        "Wine Tasting"
+      ],
+      "interests": [
+        "Startups & Business",
+        "Astrophysics",
+        "Sustainability"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/33.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 26,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-34",
+      "firstName": "Pranav",
+      "lastName": "Goel",
+      "gender": "Male",
+      "dob": "1999-05-18",
+      "age": 27,
+      "height": 186,
+      "country": "India",
+      "city": "Pune",
+      "email": "pranav.goel@example.com",
+      "phone": "+91 99617 86803",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "L.L.B.",
+      "company": "Google",
+      "designation": "Pediatrician",
+      "incomeLPA": 13,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Hindi",
+        "Malayalam",
+        "English"
+      ],
+      "religion": "Sikh",
+      "caste": "Arora",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Gardening",
+        "Photography",
+        "Gourmet Cooking",
+        "Creative Writing"
+      ],
+      "interests": [
+        "History & Museums",
+        "Psychology"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/34.jpg",
+      "preferredCities": [
+        "Pune",
+        "Pune"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 28,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Lawyer",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-35",
+      "firstName": "Nikhil",
+      "lastName": "Gill",
+      "gender": "Male",
+      "dob": "1998-03-08",
+      "age": 28,
+      "height": 180,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "nikhil.gill@example.com",
+      "phone": "+91 93801 47915",
+      "undergradCollege": "Manipal Institute of Technology",
+      "degree": "M.S. in Computer Science",
+      "company": "Apollo Hospitals",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 44,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Kannada",
+        "Malayalam"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Yoga & Meditation",
+        "Volunteering"
+      ],
+      "interests": [
+        "Self-improvement"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/35.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-36",
+      "firstName": "Yash",
+      "lastName": "Sharma",
+      "gender": "Male",
+      "dob": "1998-01-24",
+      "age": 28,
+      "height": 171,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "yash.sharma@example.com",
+      "phone": "+91 90987 29870",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "McKinsey & Company",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 37,
+      "siblings": "1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Marathi",
+        "Bengali",
+        "Malayalam"
+      ],
+      "religion": "Sikh",
+      "caste": "Khatri",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Occasionally",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Reading History",
+        "Oil Painting"
+      ],
+      "interests": [
+        "Self-improvement"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/36.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Pune"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-37",
+      "firstName": "Kunal",
+      "lastName": "Bansal",
+      "gender": "Male",
+      "dob": "1998-10-21",
+      "age": 28,
+      "height": 179,
+      "country": "India",
+      "city": "Chennai",
+      "email": "kunal.bansal@example.com",
+      "phone": "+91 98348 23634",
+      "undergradCollege": "Delhi University",
+      "degree": "M.A. in Economics",
+      "company": "HDFC Bank",
+      "designation": "Architect",
+      "incomeLPA": 27,
+      "siblings": "1 elder brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "World Traveling"
+      ],
+      "interests": [
+        "Fitness & Wellness",
+        "Finance & Investing",
+        "Psychology"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/37.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-38",
+      "firstName": "Ayush",
+      "lastName": "Naidu",
+      "gender": "Male",
+      "dob": "1988-08-03",
+      "age": 38,
+      "height": 171,
+      "country": "India",
+      "city": "Noida",
+      "email": "ayush.naidu@example.com",
+      "phone": "+91 97294 98387",
+      "undergradCollege": "VIT Vellore",
+      "degree": "M.D. in Pediatrics",
+      "company": "Microsoft",
+      "designation": "Marketing Director",
+      "incomeLPA": 53,
+      "siblings": "1 younger sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Tamil"
+      ],
+      "religion": "Sikh",
+      "caste": "Khatri",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Running Marathons"
+      ],
+      "interests": [
+        "Astrophysics",
+        "Tech & Gadgets",
+        "Finance & Investing",
+        "History & Museums"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/38.jpg",
+      "preferredCities": [
+        "Noida",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-39",
+      "firstName": "Ritik",
+      "lastName": "Sen",
+      "gender": "Male",
+      "dob": "2003-09-07",
+      "age": 23,
+      "height": 171,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "ritik.sen@example.com",
+      "phone": "+91 99110 76861",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "MBBS",
+      "company": "ICICI Bank",
+      "designation": "Cardiologist",
+      "incomeLPA": 18,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Malayalam",
+        "Punjabi"
+      ],
+      "religion": "Parsi",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Photography",
+        "Running Marathons"
+      ],
+      "interests": [
+        "Sustainability",
+        "Self-improvement",
+        "Art & Culture"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/39.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 24,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Finance Professional",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-40",
+      "firstName": "Shreyas",
+      "lastName": "Shetty",
+      "gender": "Male",
+      "dob": "2000-11-02",
+      "age": 26,
+      "height": 183,
+      "country": "India",
+      "city": "Noida",
+      "email": "shreyas.shetty@example.com",
+      "phone": "+91 97889 12145",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "B.Tech in Electronics",
+      "company": "Google",
+      "designation": "Management Consultant",
+      "incomeLPA": 16,
+      "siblings": "1 elder brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Creative Writing",
+        "Yoga & Meditation",
+        "Hiking & Trekking",
+        "Wine Tasting"
+      ],
+      "interests": [
+        "Astrophysics"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/40.jpg",
+      "preferredCities": [
+        "Noida",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 27,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-41",
+      "firstName": "Tanmay",
+      "lastName": "Arora",
+      "gender": "Male",
+      "dob": "1995-07-09",
+      "age": 31,
+      "height": 186,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "tanmay.arora@example.com",
+      "phone": "+91 93540 29800",
+      "undergradCollege": "SRM University",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "AZB & Partners",
+      "designation": "HR Business Partner",
+      "incomeLPA": 36,
+      "siblings": "1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Telugu",
+        "Kannada",
+        "Bengali"
+      ],
+      "religion": "Hindu",
+      "caste": "Arora",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Astronomy",
+        "Playing Keyboard",
+        "Salsa Dancing"
+      ],
+      "interests": [
+        "Modern Architecture",
+        "Tech & Gadgets",
+        "Finance & Investing"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/41.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-42",
+      "firstName": "Akash",
+      "lastName": "Hegde",
+      "gender": "Male",
+      "dob": "1998-01-28",
+      "age": 28,
+      "height": 178,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "akash.hegde@example.com",
+      "phone": "+91 93482 15818",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "B.Des in Product Design",
+      "company": "Apollo Hospitals",
+      "designation": "Marketing Director",
+      "incomeLPA": 30,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Marathi",
+        "Kannada"
+      ],
+      "religion": "Hindu",
+      "caste": "Maratha",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Socially",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Astronomy",
+        "Scuba Diving",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Self-improvement"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/42.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Lawyer",
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-43",
+      "firstName": "Vivek",
+      "lastName": "Jadhav",
+      "gender": "Male",
+      "dob": "1990-04-03",
+      "age": 36,
+      "height": 170,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "vivek.jadhav@example.com",
+      "phone": "+91 95046 33809",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "MBA in Marketing",
+      "company": "Deloitte",
+      "designation": "Tech Lead",
+      "incomeLPA": 69,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Startups & Business",
+        "Finance & Investing"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/43.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-44",
+      "firstName": "Rajat",
+      "lastName": "Arora",
+      "gender": "Male",
+      "dob": "1989-09-05",
+      "age": 37,
+      "height": 172,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "rajat.arora@example.com",
+      "phone": "+91 94578 16373",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "M.D. in Cardiology",
+      "company": "Deloitte",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 92,
+      "siblings": "1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Telugu",
+        "Hindi"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Wine Tasting",
+        "Classical Music",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Sustainability",
+        "Finance & Investing",
+        "Astrophysics"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/44.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Noida"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Management Consultant",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-45",
+      "firstName": "Pratyush",
+      "lastName": "Subramanian",
+      "gender": "Male",
+      "dob": "1989-08-17",
+      "age": 37,
+      "height": 186,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "pratyush.subramanian@example.com",
+      "phone": "+91 91229 47393",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "Adobe",
+      "designation": "Research Scientist",
+      "incomeLPA": 105,
+      "siblings": "1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Telugu",
+        "Kannada"
+      ],
+      "religion": "Hindu",
+      "caste": "Khatri",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Gourmet Cooking"
+      ],
+      "interests": [
+        "Sustainability",
+        "Finance & Investing",
+        "Startups & Business"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/45.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-46",
+      "firstName": "Neel",
+      "lastName": "Grover",
+      "gender": "Male",
+      "dob": "1990-11-06",
+      "age": 36,
+      "height": 186,
+      "country": "India",
+      "city": "Chennai",
+      "email": "neel.grover@example.com",
+      "phone": "+91 91992 93575",
+      "undergradCollege": "IIT Madras",
+      "degree": "B.Com (Hons)",
+      "company": "Self-Employed (Startup)",
+      "designation": "HR Business Partner",
+      "incomeLPA": 49,
+      "siblings": "1 younger sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Malayalam"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling",
+        "Playing Squash",
+        "Classical Music",
+        "Gardening"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/46.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-47",
+      "firstName": "Udit",
+      "lastName": "Hegde",
+      "gender": "Male",
+      "dob": "1999-10-27",
+      "age": 27,
+      "height": 183,
+      "country": "India",
+      "city": "Noida",
+      "email": "udit.hegde@example.com",
+      "phone": "+91 98784 72701",
+      "undergradCollege": "IIT Delhi",
+      "degree": "L.L.M.",
+      "company": "Tata Consultancy Services",
+      "designation": "Product Manager",
+      "incomeLPA": 16,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling",
+        "Reading History",
+        "Salsa Dancing",
+        "Scuba Diving"
+      ],
+      "interests": [
+        "History & Museums",
+        "Modern Architecture"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/47.jpg",
+      "preferredCities": [
+        "Noida",
+        "Pune"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 28,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-48",
+      "firstName": "Chinmay",
+      "lastName": "Menon",
+      "gender": "Male",
+      "dob": "1993-12-17",
+      "age": 33,
+      "height": 183,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "chinmay.menon@example.com",
+      "phone": "+91 93888 41359",
+      "undergradCollege": "Delhi University",
+      "degree": "M.D. in Cardiology",
+      "company": "ICICI Bank",
+      "designation": "Engineering Manager",
+      "incomeLPA": 104,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi",
+        "Marathi",
+        "Telugu"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Reading History",
+        "Scuba Diving",
+        "Photography"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/48.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Doctor",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-49",
+      "firstName": "Jatin",
+      "lastName": "Venkat",
+      "gender": "Male",
+      "dob": "1989-08-09",
+      "age": 37,
+      "height": 176,
+      "country": "India",
+      "city": "Pune",
+      "email": "jatin.venkat@example.com",
+      "phone": "+91 94935 89891",
+      "undergradCollege": "SRM University",
+      "degree": "M.D. in Cardiology",
+      "company": "Apollo Hospitals",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 69,
+      "siblings": "None (Only child)",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Marathi",
+        "Malayalam",
+        "Bengali"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Photography",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Philosophy",
+        "Self-improvement",
+        "Art & Culture"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/49.jpg",
+      "preferredCities": [
+        "Pune",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Lawyer",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-50",
+      "firstName": "Raman",
+      "lastName": "Pillai",
+      "gender": "Male",
+      "dob": "1993-01-21",
+      "age": 33,
+      "height": 172,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "raman.pillai@example.com",
+      "phone": "+91 93487 31919",
+      "undergradCollege": "SRCC Delhi",
+      "degree": "L.L.M.",
+      "company": "Meta",
+      "designation": "Marketing Director",
+      "incomeLPA": 112,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Bengali",
+        "Malayalam",
+        "Hindi"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "History & Museums",
+        "Psychology",
+        "Astrophysics",
+        "Cinema & Theatre"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/50.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-51",
+      "firstName": "Kartik",
+      "lastName": "Singh",
+      "gender": "Male",
+      "dob": "1989-08-17",
+      "age": 37,
+      "height": 171,
+      "country": "India",
+      "city": "Pune",
+      "email": "kartik.singh@example.com",
+      "phone": "+91 99299 26888",
+      "undergradCollege": "IIT Bombay",
+      "degree": "M.D. in Cardiology",
+      "company": "Goldman Sachs",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 120,
+      "siblings": "1 elder brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Gujarati"
+      ],
+      "religion": "Hindu",
+      "caste": "Kayastha",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "World Traveling",
+        "Hiking & Trekking",
+        "Playing Keyboard",
+        "Reading History"
+      ],
+      "interests": [
+        "Self-improvement",
+        "History & Museums"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/51.jpg",
+      "preferredCities": [
+        "Pune",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-52",
+      "firstName": "Ashwin",
+      "lastName": "Deshmukh",
+      "gender": "Male",
+      "dob": "2000-10-06",
+      "age": 26,
+      "height": 171,
+      "country": "India",
+      "city": "Noida",
+      "email": "ashwin.deshmukh@example.com",
+      "phone": "+91 90772 21574",
+      "undergradCollege": "SRCC Delhi",
+      "degree": "Ph.D. in Data Science",
+      "company": "ICICI Bank",
+      "designation": "Research Scientist",
+      "incomeLPA": 17,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Kannada",
+        "Malayalam",
+        "Gujarati"
+      ],
+      "religion": "Sikh",
+      "caste": "Arora",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Wine Tasting",
+        "Volunteering",
+        "World Traveling",
+        "Salsa Dancing"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Startups & Business",
+        "Finance & Investing"
+      ],
+      "personalityType": "ENFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/men/52.jpg",
+      "preferredCities": [
+        "Noida",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 21,
+      "preferredAgeMax": 27,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-53",
+      "firstName": "Madhav",
+      "lastName": "Subramanian",
+      "gender": "Male",
+      "dob": "1992-08-28",
+      "age": 34,
+      "height": 171,
+      "country": "India",
+      "city": "Noida",
+      "email": "madhav.subramanian@example.com",
+      "phone": "+91 90373 62498",
+      "undergradCollege": "IIT Delhi",
+      "degree": "B.Des in Product Design",
+      "company": "Tata Consultancy Services",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 92,
+      "siblings": "None (Only child)",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "religion": "Muslim",
+      "caste": "Sunni",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Scuba Diving",
+        "Astronomy",
+        "Playing Keyboard"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Cinema & Theatre"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/men/53.jpg",
+      "preferredCities": [
+        "Noida",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-54",
+      "firstName": "Raghav",
+      "lastName": "Patel",
+      "gender": "Male",
+      "dob": "1995-09-18",
+      "age": 31,
+      "height": 171,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "raghav.patel@example.com",
+      "phone": "+91 91676 38219",
+      "undergradCollege": "IIT Delhi",
+      "degree": "M.Tech",
+      "company": "Razorpay",
+      "designation": "Senior Software Engineer",
+      "incomeLPA": 31,
+      "siblings": "None (Only child)",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Malayalam",
+        "Kannada"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Gardening",
+        "Hiking & Trekking",
+        "Playing Tennis"
+      ],
+      "interests": [
+        "Sustainability",
+        "Fitness & Wellness"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/men/54.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-55",
+      "firstName": "Tarun",
+      "lastName": "Saxena",
+      "gender": "Male",
+      "dob": "1993-01-17",
+      "age": 33,
+      "height": 181,
+      "country": "India",
+      "city": "Chennai",
+      "email": "tarun.saxena@example.com",
+      "phone": "+91 94237 42270",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "Microsoft",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 83,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Gujarati"
+      ],
+      "religion": "Hindu",
+      "caste": "Vaishya",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Gardening",
+        "Yoga & Meditation",
+        "Hiking & Trekking",
+        "Wine Tasting"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/men/55.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-56",
+      "firstName": "Aanya",
+      "lastName": "Choudhury",
+      "gender": "Female",
+      "dob": "1994-09-27",
+      "age": 32,
+      "height": 167,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "aanya.choudhury@example.com",
+      "phone": "+91 90610 53887",
+      "undergradCollege": "IIT Bombay",
+      "degree": "M.Tech",
+      "company": "Razorpay",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 40,
+      "siblings": "None (Only child)",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Bengali",
+        "Malayalam"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling"
+      ],
+      "interests": [
+        "History & Museums",
+        "Finance & Investing"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/1.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Pune"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-57",
+      "firstName": "Diya",
+      "lastName": "Gill",
+      "gender": "Female",
+      "dob": "1999-12-08",
+      "age": 27,
+      "height": 170,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "diya.gill@example.com",
+      "phone": "+91 90548 57796",
+      "undergradCollege": "SRM University",
+      "degree": "M.D. in Cardiology",
+      "company": "AZB & Partners",
+      "designation": "Investment Banking Associate",
+      "incomeLPA": 12,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Christian",
+      "caste": "Roman Catholic",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Photography"
+      ],
+      "interests": [
+        "Psychology",
+        "Art & Culture",
+        "Modern Architecture",
+        "History & Museums"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/2.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 26,
+      "preferredAgeMax": 33,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-58",
+      "firstName": "Saanvi",
+      "lastName": "Banerjee",
+      "gender": "Female",
+      "dob": "1991-03-24",
+      "age": 35,
+      "height": 164,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "saanvi.banerjee@example.com",
+      "phone": "+91 90480 52199",
+      "undergradCollege": "SRCC Delhi",
+      "degree": "MBA in Marketing",
+      "company": "PwC",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 83,
+      "siblings": "2 elder sisters",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Running Marathons",
+        "Yoga & Meditation",
+        "Salsa Dancing",
+        "Playing Tennis"
+      ],
+      "interests": [
+        "Modern Architecture",
+        "Philosophy"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/3.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 34,
+      "preferredAgeMax": 41,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-59",
+      "firstName": "Ananya",
+      "lastName": "Bansal",
+      "gender": "Female",
+      "dob": "1998-08-09",
+      "age": 28,
+      "height": 171,
+      "country": "India",
+      "city": "Chennai",
+      "email": "ananya.bansal@example.com",
+      "phone": "+91 97074 53813",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "J.P. Morgan",
+      "designation": "Marketing Director",
+      "incomeLPA": 35,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "English",
+        "Telugu"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Playing Squash"
+      ],
+      "interests": [
+        "Sustainability",
+        "Cinema & Theatre",
+        "Startups & Business"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/4.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-60",
+      "firstName": "Aadhya",
+      "lastName": "Sen",
+      "gender": "Female",
+      "dob": "2000-11-25",
+      "age": 26,
+      "height": 172,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "aadhya.sen@example.com",
+      "phone": "+91 93015 21623",
+      "undergradCollege": "VIT Vellore",
+      "degree": "MBA in Finance",
+      "company": "PwC",
+      "designation": "Engineering Manager",
+      "incomeLPA": 15,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Punjabi"
+      ],
+      "religion": "Jain",
+      "caste": "Khandelwal",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Gourmet Cooking",
+        "Playing Tennis"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Self-improvement"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/5.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Noida"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Doctor",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-61",
+      "firstName": "Pari",
+      "lastName": "Saxena",
+      "gender": "Female",
+      "dob": "1992-07-09",
+      "age": 34,
+      "height": 175,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "pari.saxena@example.com",
+      "phone": "+91 96778 33913",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "Ph.D. in Data Science",
+      "company": "Apollo Hospitals",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 79,
+      "siblings": "2 elder sisters",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Punjabi",
+        "Kannada"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Volunteering",
+        "Scuba Diving",
+        "World Traveling"
+      ],
+      "interests": [
+        "Fitness & Wellness"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/6.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 33,
+      "preferredAgeMax": 40,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-62",
+      "firstName": "Anika",
+      "lastName": "Sodhi",
+      "gender": "Female",
+      "dob": "2000-05-21",
+      "age": 26,
+      "height": 162,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "anika.sodhi@example.com",
+      "phone": "+91 92007 43365",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "Dual Degree (B.Tech + M.Tech)",
+      "company": "Microsoft",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 14,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Playing Keyboard",
+        "Reading History"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Startups & Business"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/7.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Noida"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-63",
+      "firstName": "Ira",
+      "lastName": "Pandey",
+      "gender": "Female",
+      "dob": "1995-10-01",
+      "age": 31,
+      "height": 164,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "ira.pandey@example.com",
+      "phone": "+91 98575 56473",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "M.A. in Economics",
+      "company": "Goldman Sachs",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 32,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Punjabi",
+        "Malayalam"
+      ],
+      "religion": "Christian",
+      "caste": "Protestant",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Playing Squash"
+      ],
+      "interests": [
+        "Modern Architecture",
+        "Self-improvement",
+        "Sustainability"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/8.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Lawyer",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-64",
+      "firstName": "Avani",
+      "lastName": "Pandey",
+      "gender": "Female",
+      "dob": "2003-05-21",
+      "age": 23,
+      "height": 166,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "avani.pandey@example.com",
+      "phone": "+91 93829 52818",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "M.Tech",
+      "company": "Goldman Sachs",
+      "designation": "Management Consultant",
+      "incomeLPA": 14,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi",
+        "Hindi",
+        "Tamil"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Gardening",
+        "Astronomy"
+      ],
+      "interests": [
+        "History & Museums",
+        "Startups & Business",
+        "Fitness & Wellness"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/9.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Pune"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Entrepreneur",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-65",
+      "firstName": "Prisha",
+      "lastName": "Saxena",
+      "gender": "Female",
+      "dob": "1995-03-17",
+      "age": 31,
+      "height": 162,
+      "country": "India",
+      "city": "Pune",
+      "email": "prisha.saxena@example.com",
+      "phone": "+91 92557 43815",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "MBA in Marketing",
+      "company": "Self-Employed (Startup)",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 27,
+      "siblings": "2 elder sisters",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Tamil",
+        "Telugu",
+        "Punjabi"
+      ],
+      "religion": "Christian",
+      "caste": "Syrian Christian",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Running Marathons"
+      ],
+      "interests": [
+        "Modern Architecture"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/10.jpg",
+      "preferredCities": [
+        "Pune",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Product Manager",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-66",
+      "firstName": "Riya",
+      "lastName": "Saxena",
+      "gender": "Female",
+      "dob": "2001-06-09",
+      "age": 25,
+      "height": 170,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "riya.saxena@example.com",
+      "phone": "+91 98761 59043",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "Dual Degree (B.Tech + M.Tech)",
+      "company": "McKinsey & Company",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 17,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Kannada",
+        "English",
+        "Bengali"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Classical Music",
+        "Photography"
+      ],
+      "interests": [
+        "Sustainability",
+        "Psychology",
+        "Art & Culture",
+        "Fitness & Wellness"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/11.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 24,
+      "preferredAgeMax": 31,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-67",
+      "firstName": "Shreya",
+      "lastName": "Deshmukh",
+      "gender": "Female",
+      "dob": "1996-12-20",
+      "age": 30,
+      "height": 159,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "shreya.deshmukh@example.com",
+      "phone": "+91 96495 64566",
+      "undergradCollege": "VIT Vellore",
+      "degree": "B.Des in Product Design",
+      "company": "Adobe",
+      "designation": "Management Consultant",
+      "incomeLPA": 24,
+      "siblings": "2 elder sisters",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Marathi",
+        "Hindi"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Yoga & Meditation",
+        "Classical Music",
+        "Wine Tasting"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Cinema & Theatre",
+        "Modern Architecture"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/12.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-68",
+      "firstName": "Sneha",
+      "lastName": "Ahluwalia",
+      "gender": "Female",
+      "dob": "1999-02-12",
+      "age": 27,
+      "height": 163,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "sneha.ahluwalia@example.com",
+      "phone": "+91 96219 12133",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "B.Des in Product Design",
+      "company": "HDFC Bank",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 8,
+      "siblings": "None (Only child)",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Yoga & Meditation",
+        "Gourmet Cooking",
+        "Photography"
+      ],
+      "interests": [
+        "Finance & Investing",
+        "Psychology",
+        "Startups & Business",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/13.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 26,
+      "preferredAgeMax": 33,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Product Manager",
+        "Management Consultant",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-69",
+      "firstName": "Neha",
+      "lastName": "Bansal",
+      "gender": "Female",
+      "dob": "1989-11-20",
+      "age": 37,
+      "height": 157,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "neha.bansal@example.com",
+      "phone": "+91 99024 85659",
+      "undergradCollege": "IIT Bombay",
+      "degree": "B.Com (Hons)",
+      "company": "Infosys",
+      "designation": "Cardiologist",
+      "incomeLPA": 82,
+      "siblings": "1 younger sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Gardening",
+        "Hiking & Trekking",
+        "Astronomy",
+        "Playing Keyboard"
+      ],
+      "interests": [
+        "Modern Architecture"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/14.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Chennai"
+      ],
+      "preferredAgeMin": 36,
+      "preferredAgeMax": 43,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Lawyer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-70",
+      "firstName": "Priya",
+      "lastName": "Chowdary",
+      "gender": "Female",
+      "dob": "1988-07-02",
+      "age": 38,
+      "height": 167,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "priya.chowdary@example.com",
+      "phone": "+91 90567 79026",
+      "undergradCollege": "VIT Vellore",
+      "degree": "MBBS",
+      "company": "McKinsey & Company",
+      "designation": "Pediatrician",
+      "incomeLPA": 89,
+      "siblings": "2 elder sisters",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "English",
+        "Bengali"
+      ],
+      "religion": "Christian",
+      "caste": "Roman Catholic",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Yoga & Meditation",
+        "Salsa Dancing"
+      ],
+      "interests": [
+        "Startups & Business",
+        "Art & Culture"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/15.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 37,
+      "preferredAgeMax": 44,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Product Manager",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-71",
+      "firstName": "Aditi",
+      "lastName": "Mehta",
+      "gender": "Female",
+      "dob": "1994-04-07",
+      "age": 32,
+      "height": 168,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "aditi.mehta@example.com",
+      "phone": "+91 90160 15079",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "M.D. in Pediatrics",
+      "company": "Tata Consultancy Services",
+      "designation": "Marketing Director",
+      "incomeLPA": 39,
+      "siblings": "1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi",
+        "Kannada",
+        "English"
+      ],
+      "religion": "Muslim",
+      "caste": "Sunni",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Startups & Business",
+        "Astrophysics",
+        "Psychology"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/16.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Management Consultant",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-72",
+      "firstName": "Kavya",
+      "lastName": "Goel",
+      "gender": "Female",
+      "dob": "1997-10-04",
+      "age": 29,
+      "height": 168,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "kavya.goel@example.com",
+      "phone": "+91 91976 71411",
+      "undergradCollege": "BITS Pilani",
+      "degree": "M.Tech",
+      "company": "ICICI Bank",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 25,
+      "siblings": "1 younger sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Kannada",
+        "Tamil"
+      ],
+      "religion": "Sikh",
+      "caste": "Jat",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Oil Painting"
+      ],
+      "interests": [
+        "Psychology",
+        "Tech & Gadgets",
+        "Modern Architecture"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/17.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-73",
+      "firstName": "Divya",
+      "lastName": "Goel",
+      "gender": "Female",
+      "dob": "2002-03-08",
+      "age": 24,
+      "height": 175,
+      "country": "India",
+      "city": "Pune",
+      "email": "divya.goel@example.com",
+      "phone": "+91 95794 85707",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "M.Tech",
+      "company": "Self-Employed (Startup)",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 10,
+      "siblings": "1 younger sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "Christian",
+      "caste": "Syrian Christian",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Volunteering",
+        "Hiking & Trekking",
+        "Wine Tasting",
+        "Photography"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Food & Dining"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/18.jpg",
+      "preferredCities": [
+        "Pune",
+        "Pune"
+      ],
+      "preferredAgeMin": 23,
+      "preferredAgeMax": 30,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-74",
+      "firstName": "Pooja",
+      "lastName": "Chatterjee",
+      "gender": "Female",
+      "dob": "1992-06-04",
+      "age": 34,
+      "height": 166,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "pooja.chatterjee@example.com",
+      "phone": "+91 90488 12738",
+      "undergradCollege": "IIT Delhi",
+      "degree": "B.Com (Hons)",
+      "company": "Meta",
+      "designation": "Product Manager",
+      "incomeLPA": 78,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Hindi",
+        "Kannada"
+      ],
+      "religion": "Sikh",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Classical Music",
+        "Photography"
+      ],
+      "interests": [
+        "Self-improvement",
+        "Art & Culture",
+        "Fitness & Wellness",
+        "Food & Dining"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/19.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Kolkata"
+      ],
+      "preferredAgeMin": 33,
+      "preferredAgeMax": 40,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-75",
+      "firstName": "Deepika",
+      "lastName": "Naidu",
+      "gender": "Female",
+      "dob": "1993-03-08",
+      "age": 33,
+      "height": 162,
+      "country": "India",
+      "city": "Ahmedabad",
+      "email": "deepika.naidu@example.com",
+      "phone": "+91 95484 67465",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "B.Des in Product Design",
+      "company": "McKinsey & Company",
+      "designation": "Cardiologist",
+      "incomeLPA": 96,
+      "siblings": "1 younger brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Tamil",
+        "Gujarati"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Running Marathons"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Finance & Investing"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/20.jpg",
+      "preferredCities": [
+        "Ahmedabad",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Product Manager",
+        "Entrepreneur",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-76",
+      "firstName": "Tanvi",
+      "lastName": "Choudhury",
+      "gender": "Female",
+      "dob": "1991-06-09",
+      "age": 35,
+      "height": 163,
+      "country": "India",
+      "city": "Noida",
+      "email": "tanvi.choudhury@example.com",
+      "phone": "+91 92647 68136",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "B.Arch",
+      "company": "Deloitte",
+      "designation": "HR Business Partner",
+      "incomeLPA": 103,
+      "siblings": "None (Only child)",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Telugu",
+        "Bengali",
+        "Kannada"
+      ],
+      "religion": "Muslim",
+      "caste": "Sunni",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Scuba Diving",
+        "Yoga & Meditation",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "History & Museums",
+        "Startups & Business"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/21.jpg",
+      "preferredCities": [
+        "Noida",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 34,
+      "preferredAgeMax": 41,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-77",
+      "firstName": "Rithika",
+      "lastName": "Patil",
+      "gender": "Female",
+      "dob": "1998-09-07",
+      "age": 28,
+      "height": 158,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "rithika.patil@example.com",
+      "phone": "+91 91933 86851",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "B.Com (Hons)",
+      "company": "Flipkart",
+      "designation": "Senior Software Engineer",
+      "incomeLPA": 45,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Bengali",
+        "Telugu",
+        "Hindi"
+      ],
+      "religion": "Hindu",
+      "caste": "Iyer",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Gardening",
+        "Astronomy"
+      ],
+      "interests": [
+        "Sustainability"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/22.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-78",
+      "firstName": "Shruti",
+      "lastName": "Shah",
+      "gender": "Female",
+      "dob": "1996-10-14",
+      "age": 30,
+      "height": 159,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "shruti.shah@example.com",
+      "phone": "+91 96476 95170",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "MBBS",
+      "company": "Infosys",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 41,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Gujarati"
+      ],
+      "religion": "Muslim",
+      "caste": "Sunni",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Classical Music",
+        "Creative Writing"
+      ],
+      "interests": [
+        "History & Museums",
+        "Cinema & Theatre",
+        "Finance & Investing"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/23.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Lawyer",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-79",
+      "firstName": "Anjali",
+      "lastName": "Shetty",
+      "gender": "Female",
+      "dob": "1989-08-23",
+      "age": 37,
+      "height": 153,
+      "country": "India",
+      "city": "Kolkata",
+      "email": "anjali.shetty@example.com",
+      "phone": "+91 97485 25214",
+      "undergradCollege": "IIT Bombay",
+      "degree": "Chartered Accountancy (CA)",
+      "company": "Amazon",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 77,
+      "siblings": "1 younger sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi",
+        "English",
+        "Punjabi"
+      ],
+      "religion": "Hindu",
+      "caste": "Khatri",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Never",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Wine Tasting",
+        "Hiking & Trekking",
+        "Playing Squash",
+        "Playing Keyboard"
+      ],
+      "interests": [
+        "Self-improvement",
+        "Sustainability",
+        "Psychology"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/24.jpg",
+      "preferredCities": [
+        "Kolkata",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 36,
+      "preferredAgeMax": 43,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Finance Professional",
+        "Management Consultant",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-80",
+      "firstName": "Kriti",
+      "lastName": "Menon",
+      "gender": "Female",
+      "dob": "1988-06-21",
+      "age": 38,
+      "height": 175,
+      "country": "India",
+      "city": "Chennai",
+      "email": "kriti.menon@example.com",
+      "phone": "+91 94306 39013",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "B.Tech in Electronics",
+      "company": "Uber",
+      "designation": "Product Manager",
+      "incomeLPA": 114,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Marathi",
+        "English"
+      ],
+      "religion": "Jain",
+      "caste": "Oswal",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Playing Squash",
+        "Gardening",
+        "Volunteering",
+        "Scuba Diving"
+      ],
+      "interests": [
+        "Startups & Business"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/25.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 37,
+      "preferredAgeMax": 44,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-81",
+      "firstName": "Nisha",
+      "lastName": "Bansal",
+      "gender": "Female",
+      "dob": "1996-06-25",
+      "age": 30,
+      "height": 174,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "nisha.bansal@example.com",
+      "phone": "+91 95107 53488",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "Ph.D. in Data Science",
+      "company": "Uber",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 36,
+      "siblings": "1 younger sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Hindi",
+        "Bengali",
+        "Kannada"
+      ],
+      "religion": "Sikh",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Salsa Dancing",
+        "Scuba Diving",
+        "Oil Painting"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/26.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Noida"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-82",
+      "firstName": "Aishwarya",
+      "lastName": "Mishra",
+      "gender": "Female",
+      "dob": "1991-11-12",
+      "age": 35,
+      "height": 156,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "aishwarya.mishra@example.com",
+      "phone": "+91 93484 63070",
+      "undergradCollege": "IIT Delhi",
+      "degree": "B.Tech in Computer Science",
+      "company": "Razorpay",
+      "designation": "Cardiologist",
+      "incomeLPA": 51,
+      "siblings": "2 elder sisters",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Kannada",
+        "English"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Volunteering",
+        "Gourmet Cooking",
+        "Playing Squash"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/27.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Chennai"
+      ],
+      "preferredAgeMin": 34,
+      "preferredAgeMax": 41,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-83",
+      "firstName": "Swati",
+      "lastName": "Kapoor",
+      "gender": "Female",
+      "dob": "1999-11-08",
+      "age": 27,
+      "height": 158,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "swati.kapoor@example.com",
+      "phone": "+91 97577 77206",
+      "undergradCollege": "NIT Trichy",
+      "degree": "B.Arch",
+      "company": "Flipkart",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 15,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Telugu",
+        "Hindi"
+      ],
+      "religion": "Parsi",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Yoga & Meditation",
+        "Gourmet Cooking",
+        "Gardening"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/28.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 26,
+      "preferredAgeMax": 33,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-84",
+      "firstName": "Meera",
+      "lastName": "Jain",
+      "gender": "Female",
+      "dob": "1993-08-04",
+      "age": 33,
+      "height": 175,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "meera.jain@example.com",
+      "phone": "+91 97404 80249",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "L.L.B.",
+      "company": "Deloitte",
+      "designation": "Cardiologist",
+      "incomeLPA": 66,
+      "siblings": "1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Bengali",
+        "Marathi",
+        "Kannada"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Socially",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Wine Tasting",
+        "Gardening",
+        "Reading History",
+        "Salsa Dancing"
+      ],
+      "interests": [
+        "Philosophy",
+        "Modern Architecture",
+        "Art & Culture",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ENFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/29.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 32,
+      "preferredAgeMax": 39,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Management Consultant",
+        "Doctor",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-85",
+      "firstName": "Radhika",
+      "lastName": "Gupta",
+      "gender": "Female",
+      "dob": "1988-09-07",
+      "age": 38,
+      "height": 153,
+      "country": "India",
+      "city": "Chennai",
+      "email": "radhika.gupta@example.com",
+      "phone": "+91 96806 79119",
+      "undergradCollege": "SRM University",
+      "degree": "M.S. in Computer Science",
+      "company": "J.P. Morgan",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 51,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Hindi",
+        "Punjabi"
+      ],
+      "religion": "Hindu",
+      "caste": "Iyer",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Socially",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Volunteering",
+        "Reading History"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Cinema & Theatre"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/30.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Chennai"
+      ],
+      "preferredAgeMin": 37,
+      "preferredAgeMax": 44,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-86",
+      "firstName": "Nidhi",
+      "lastName": "Chatterjee",
+      "gender": "Female",
+      "dob": "2003-01-01",
+      "age": 23,
+      "height": 175,
+      "country": "India",
+      "city": "Chennai",
+      "email": "nidhi.chatterjee@example.com",
+      "phone": "+91 99901 97832",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "L.L.B.",
+      "company": "PwC",
+      "designation": "Data Scientist",
+      "incomeLPA": 8,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling",
+        "Playing Keyboard",
+        "Classical Music"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Self-improvement"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/31.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-87",
+      "firstName": "Garima",
+      "lastName": "Goel",
+      "gender": "Female",
+      "dob": "1988-08-03",
+      "age": 38,
+      "height": 153,
+      "country": "India",
+      "city": "Chennai",
+      "email": "garima.goel@example.com",
+      "phone": "+91 90289 39739",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "B.Tech in Electronics",
+      "company": "J.P. Morgan",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 54,
+      "siblings": "1 younger sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Gujarati",
+        "Tamil",
+        "Bengali"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Playing Squash",
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Astrophysics",
+        "Startups & Business"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/32.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Chennai"
+      ],
+      "preferredAgeMin": 37,
+      "preferredAgeMax": 44,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-88",
+      "firstName": "Richa",
+      "lastName": "Singhal",
+      "gender": "Female",
+      "dob": "2001-08-11",
+      "age": 25,
+      "height": 169,
+      "country": "India",
+      "city": "Chennai",
+      "email": "richa.singhal@example.com",
+      "phone": "+91 92564 87340",
+      "undergradCollege": "Armed Forces Medical College (AFMC)",
+      "degree": "Ph.D. in Data Science",
+      "company": "Infosys",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 16,
+      "siblings": "1 elder brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Hindi",
+        "English",
+        "Punjabi"
+      ],
+      "religion": "Muslim",
+      "caste": "Shia",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Photography",
+        "Playing Squash"
+      ],
+      "interests": [
+        "Modern Architecture"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/33.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Bangalore"
+      ],
+      "preferredAgeMin": 24,
+      "preferredAgeMax": 31,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-89",
+      "firstName": "Payal",
+      "lastName": "Shah",
+      "gender": "Female",
+      "dob": "2003-01-25",
+      "age": 23,
+      "height": 170,
+      "country": "India",
+      "city": "Chennai",
+      "email": "payal.shah@example.com",
+      "phone": "+91 95442 85825",
+      "undergradCollege": "IIT Madras",
+      "degree": "B.Com (Hons)",
+      "company": "Self-Employed (Startup)",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 18,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "English"
+      ],
+      "religion": "Hindu",
+      "caste": "Gowda",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Reading History"
+      ],
+      "interests": [
+        "History & Museums",
+        "Cinema & Theatre",
+        "Psychology"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/34.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Pune"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-90",
+      "firstName": "Simran",
+      "lastName": "Kapoor",
+      "gender": "Female",
+      "dob": "1989-05-12",
+      "age": 37,
+      "height": 154,
+      "country": "India",
+      "city": "Delhi NCR",
+      "email": "simran.kapoor@example.com",
+      "phone": "+91 96757 95122",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "Dual Degree (B.Tech + M.Tech)",
+      "company": "Razorpay",
+      "designation": "Investment Banking Associate",
+      "incomeLPA": 114,
+      "siblings": "2 elder sisters",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Malayalam",
+        "Telugu",
+        "Punjabi"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Socially",
+      "drinking": "Socially",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Classical Music"
+      ],
+      "interests": [
+        "Fitness & Wellness",
+        "Philosophy",
+        "Food & Dining",
+        "History & Museums"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/35.jpg",
+      "preferredCities": [
+        "Delhi NCR",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 36,
+      "preferredAgeMax": 43,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Management Consultant",
+        "Lawyer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-91",
+      "firstName": "Ishita",
+      "lastName": "Mehta",
+      "gender": "Female",
+      "dob": "1999-03-22",
+      "age": 27,
+      "height": 153,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "ishita.mehta@example.com",
+      "phone": "+91 90551 52182",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "B.Com (Hons)",
+      "company": "Flipkart",
+      "designation": "Pediatrician",
+      "incomeLPA": 14,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Hindu",
+      "caste": "Sindhi",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Gardening"
+      ],
+      "interests": [
+        "Psychology",
+        "Philosophy",
+        "Startups & Business",
+        "History & Museums"
+      ],
+      "personalityType": "ENFP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/36.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Chennai"
+      ],
+      "preferredAgeMin": 26,
+      "preferredAgeMax": 33,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Doctor",
+        "Product Manager",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-92",
+      "firstName": "Arushi",
+      "lastName": "Singh",
+      "gender": "Female",
+      "dob": "1998-04-08",
+      "age": 28,
+      "height": 169,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "arushi.singh@example.com",
+      "phone": "+91 91313 41569",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "MBA in Finance",
+      "company": "Google",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 36,
+      "siblings": "2 elder sisters",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Bengali",
+        "Tamil",
+        "Hindi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Vegetarian",
+      "hobbies": [
+        "Classical Music"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Psychology",
+        "Fitness & Wellness",
+        "Food & Dining"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/37.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Doctor",
+        "Management Consultant",
+        "Finance Professional"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-93",
+      "firstName": "Sakshi",
+      "lastName": "Gill",
+      "gender": "Female",
+      "dob": "2003-01-03",
+      "age": 23,
+      "height": 162,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "sakshi.gill@example.com",
+      "phone": "+91 91967 10903",
+      "undergradCollege": "Anna University",
+      "degree": "B.Com (Hons)",
+      "company": "Razorpay",
+      "designation": "Product Manager",
+      "incomeLPA": 17,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Hindi"
+      ],
+      "religion": "Parsi",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Playing Tennis"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Art & Culture",
+        "Food & Dining",
+        "Modern Architecture"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/38.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 22,
+      "preferredAgeMax": 29,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Finance Professional",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-94",
+      "firstName": "Anushka",
+      "lastName": "Sharma",
+      "gender": "Female",
+      "dob": "1996-02-24",
+      "age": 30,
+      "height": 174,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "anushka.sharma@example.com",
+      "phone": "+91 97802 16719",
+      "undergradCollege": "Symbiosis Pune",
+      "degree": "B.Com (Hons)",
+      "company": "AZB & Partners",
+      "designation": "Co-Founder & CEO",
+      "incomeLPA": 19,
+      "siblings": "2 elder sisters",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Tamil"
+      ],
+      "religion": "Sikh",
+      "caste": "Khatri",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Gourmet Cooking",
+        "Classical Music"
+      ],
+      "interests": [
+        "Psychology",
+        "Astrophysics",
+        "Finance & Investing",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/39.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-95",
+      "firstName": "Sonali",
+      "lastName": "Dubey",
+      "gender": "Female",
+      "dob": "1996-09-27",
+      "age": 30,
+      "height": 167,
+      "country": "India",
+      "city": "Chennai",
+      "email": "sonali.dubey@example.com",
+      "phone": "+91 91979 68230",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "MBA in Finance",
+      "company": "Self-Employed (Startup)",
+      "designation": "Cardiologist",
+      "incomeLPA": 29,
+      "siblings": "1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Gujarati",
+        "English",
+        "Marathi"
+      ],
+      "religion": "Sikh",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "World Traveling"
+      ],
+      "interests": [
+        "Cinema & Theatre",
+        "Philosophy",
+        "Modern Architecture",
+        "Tech & Gadgets"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/40.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Sikh",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Paused"
+    },
+    {
+      "id": "cust-96",
+      "firstName": "Shalini",
+      "lastName": "Bhatt",
+      "gender": "Female",
+      "dob": "1998-01-24",
+      "age": 28,
+      "height": 158,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "shalini.bhatt@example.com",
+      "phone": "+91 98742 12548",
+      "undergradCollege": "NIT Trichy",
+      "degree": "M.D. in Pediatrics",
+      "company": "Meta",
+      "designation": "Architect",
+      "incomeLPA": 36,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Malayalam",
+        "English",
+        "Marathi"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Photography",
+        "Reading History"
+      ],
+      "interests": [
+        "Tech & Gadgets"
+      ],
+      "personalityType": "INFP",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/41.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Gurgaon"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Onboarding"
+    },
+    {
+      "id": "cust-97",
+      "firstName": "Kajal",
+      "lastName": "Bansal",
+      "gender": "Female",
+      "dob": "1989-03-08",
+      "age": 37,
+      "height": 155,
+      "country": "India",
+      "city": "Pune",
+      "email": "kajal.bansal@example.com",
+      "phone": "+91 98154 27866",
+      "undergradCollege": "IIT Madras",
+      "degree": "L.L.M.",
+      "company": "Razorpay",
+      "designation": "Vice President - Strategy",
+      "incomeLPA": 109,
+      "siblings": "1 younger sister",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Kannada",
+        "English",
+        "Hindi"
+      ],
+      "religion": "Hindu",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Gardening",
+        "Gourmet Cooking",
+        "World Traveling"
+      ],
+      "interests": [
+        "Cinema & Theatre"
+      ],
+      "personalityType": "ENFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/42.jpg",
+      "preferredCities": [
+        "Pune",
+        "Noida"
+      ],
+      "preferredAgeMin": 36,
+      "preferredAgeMax": 43,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Lawyer",
+        "Software Engineer",
+        "Entrepreneur"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-98",
+      "firstName": "Mansha",
+      "lastName": "Shah",
+      "gender": "Female",
+      "dob": "2000-03-02",
+      "age": 26,
+      "height": 157,
+      "country": "India",
+      "city": "Chennai",
+      "email": "mansha.shah@example.com",
+      "phone": "+91 93145 88622",
+      "undergradCollege": "BITS Pilani",
+      "degree": "L.L.B.",
+      "company": "Self-Employed (Startup)",
+      "designation": "Pediatrician",
+      "incomeLPA": 15,
+      "siblings": "1 younger brother",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Hindi",
+        "English",
+        "Kannada"
+      ],
+      "religion": "Hindu",
+      "caste": "Maratha",
+      "openToRelocate": "Depends",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Socially",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "World Traveling"
+      ],
+      "interests": [
+        "Food & Dining",
+        "Tech & Gadgets",
+        "Astrophysics",
+        "Startups & Business"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/43.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Pune"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-99",
+      "firstName": "Preeti",
+      "lastName": "Iyer",
+      "gender": "Female",
+      "dob": "1997-06-04",
+      "age": 29,
+      "height": 170,
+      "country": "India",
+      "city": "Chennai",
+      "email": "preeti.iyer@example.com",
+      "phone": "+91 91599 50880",
+      "undergradCollege": "NIT Trichy",
+      "degree": "M.D. in Pediatrics",
+      "company": "Uber",
+      "designation": "Research Scientist",
+      "incomeLPA": 38,
+      "siblings": "1 elder brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Marathi"
+      ],
+      "religion": "Hindu",
+      "caste": "Iyer",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Hiking & Trekking"
+      ],
+      "interests": [
+        "Psychology"
+      ],
+      "personalityType": "INTP",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/44.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Hyderabad"
+      ],
+      "preferredAgeMin": 28,
+      "preferredAgeMax": 35,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Management Consultant",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-100",
+      "firstName": "Priyanka",
+      "lastName": "Jadhav",
+      "gender": "Female",
+      "dob": "2000-06-14",
+      "age": 26,
+      "height": 154,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "priyanka.jadhav@example.com",
+      "phone": "+91 91895 86512",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "B.Arch",
+      "company": "McKinsey & Company",
+      "designation": "Senior Software Engineer",
+      "incomeLPA": 9,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Hindi",
+        "Marathi"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Running Marathons",
+        "Playing Squash",
+        "Salsa Dancing",
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "History & Museums",
+        "Psychology",
+        "Philosophy"
+      ],
+      "personalityType": "ISFJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/45.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 25,
+      "preferredAgeMax": 32,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Entrepreneur",
+        "Doctor",
+        "Lawyer"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "New Lead"
+    },
+    {
+      "id": "cust-101",
+      "firstName": "Rupali",
+      "lastName": "Shetty",
+      "gender": "Female",
+      "dob": "1998-05-01",
+      "age": 28,
+      "height": 154,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "rupali.shetty@example.com",
+      "phone": "+91 97450 77486",
+      "undergradCollege": "St. Stephen's College",
+      "degree": "L.L.B.",
+      "company": "Apollo Hospitals",
+      "designation": "Architect",
+      "incomeLPA": 20,
+      "siblings": "None (Only child)",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "Buddhist",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Never",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Scuba Diving",
+        "Gourmet Cooking",
+        "Classical Music",
+        "Reading History"
+      ],
+      "interests": [
+        "Art & Culture",
+        "Cinema & Theatre",
+        "Psychology",
+        "Self-improvement"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/46.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Noida"
+      ],
+      "preferredAgeMin": 27,
+      "preferredAgeMax": 34,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Finance Professional",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Active"
+    },
+    {
+      "id": "cust-102",
+      "firstName": "Suhani",
+      "lastName": "Singh",
+      "gender": "Female",
+      "dob": "2001-07-15",
+      "age": 25,
+      "height": 160,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "suhani.singh@example.com",
+      "phone": "+91 93211 14135",
+      "undergradCollege": "Columbia University",
+      "degree": "L.L.M.",
+      "company": "Razorpay",
+      "designation": "Management Consultant",
+      "incomeLPA": 8,
+      "siblings": "1 elder sister & 1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Telugu"
+      ],
+      "religion": "Jain",
+      "caste": "Khandelwal",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "No",
+      "smoking": "Socially",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Scuba Diving"
+      ],
+      "interests": [
+        "Self-improvement"
+      ],
+      "personalityType": "ESTP",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/47.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Chennai"
+      ],
+      "preferredAgeMin": 24,
+      "preferredAgeMax": 31,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Product Manager",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-103",
+      "firstName": "Vanshika",
+      "lastName": "Pillai",
+      "gender": "Female",
+      "dob": "1990-09-26",
+      "age": 36,
+      "height": 153,
+      "country": "India",
+      "city": "Bangalore",
+      "email": "vanshika.pillai@example.com",
+      "phone": "+91 99587 13722",
+      "undergradCollege": "RV College of Engineering",
+      "degree": "B.Tech in Electronics",
+      "company": "ICICI Bank",
+      "designation": "UX Lead Designer",
+      "incomeLPA": 50,
+      "siblings": "1 younger sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Yes",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Running Marathons",
+        "World Traveling",
+        "Classical Music",
+        "Oil Painting"
+      ],
+      "interests": [
+        "Philosophy",
+        "History & Museums",
+        "Tech & Gadgets",
+        "Finance & Investing"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/48.jpg",
+      "preferredCities": [
+        "Bangalore",
+        "Mumbai"
+      ],
+      "preferredAgeMin": 35,
+      "preferredAgeMax": 42,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Software Engineer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-104",
+      "firstName": "Disha",
+      "lastName": "Chowdary",
+      "gender": "Female",
+      "dob": "1996-06-15",
+      "age": 30,
+      "height": 157,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "disha.chowdary@example.com",
+      "phone": "+91 90663 93606",
+      "undergradCollege": "IIM Bangalore",
+      "degree": "B.Arch",
+      "company": "Razorpay",
+      "designation": "Marketing Director",
+      "incomeLPA": 32,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Bengali",
+        "Kannada"
+      ],
+      "religion": "Jain",
+      "caste": "Oswal",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Occasionally",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Wine Tasting",
+        "Volunteering",
+        "Yoga & Meditation",
+        "Running Marathons"
+      ],
+      "interests": [
+        "History & Museums"
+      ],
+      "personalityType": "INTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/49.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Management Consultant",
+        "Product Manager",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Jain",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Meeting Scheduled"
+    },
+    {
+      "id": "cust-105",
+      "firstName": "Nikita",
+      "lastName": "Reddy",
+      "gender": "Female",
+      "dob": "2001-02-15",
+      "age": 25,
+      "height": 155,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "nikita.reddy@example.com",
+      "phone": "+91 95523 32664",
+      "undergradCollege": "IIM Ahmedabad",
+      "degree": "B.Tech in Electronics",
+      "company": "J.P. Morgan",
+      "designation": "Corporate Lawyer",
+      "incomeLPA": 18,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Buddhist",
+      "caste": "Neo-Buddhist",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Astronomy",
+        "Playing Tennis",
+        "Playing Squash"
+      ],
+      "interests": [
+        "Finance & Investing",
+        "Sustainability"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Marriage-oriented, looking for mutual respect and growth",
+      "photoUrl": "https://randomuser.me/api/portraits/women/50.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Delhi NCR"
+      ],
+      "preferredAgeMin": 24,
+      "preferredAgeMax": 31,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Software Engineer"
+      ],
+      "preferredReligion": [
+        "Buddhist",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Match Sent"
+    },
+    {
+      "id": "cust-106",
+      "firstName": "Rhea",
+      "lastName": "Sen",
+      "gender": "Female",
+      "dob": "1994-06-18",
+      "age": 32,
+      "height": 154,
+      "country": "India",
+      "city": "Pune",
+      "email": "rhea.sen@example.com",
+      "phone": "+91 92777 13823",
+      "undergradCollege": "IIT Delhi",
+      "degree": "Ph.D. in Data Science",
+      "company": "Flipkart",
+      "designation": "Engineering Manager",
+      "incomeLPA": 27,
+      "siblings": "1 younger sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "Gujarati"
+      ],
+      "religion": "Hindu",
+      "caste": "Kayastha",
+      "openToRelocate": "No",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Never",
+      "drinking": "Never",
+      "dietPreference": "Eggetarian",
+      "hobbies": [
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Sustainability",
+        "Fitness & Wellness"
+      ],
+      "personalityType": "ISTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/51.jpg",
+      "preferredCities": [
+        "Pune",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Postgraduate",
+      "preferredProfession": [
+        "Lawyer",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Hindu",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-107",
+      "firstName": "Ananya",
+      "lastName": "Srivastava",
+      "gender": "Female",
+      "dob": "1995-11-01",
+      "age": 31,
+      "height": 153,
+      "country": "India",
+      "city": "Hyderabad",
+      "email": "ananya.srivastava@example.com",
+      "phone": "+91 98901 46968",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "M.D. in Cardiology",
+      "company": "McKinsey & Company",
+      "designation": "Architect",
+      "incomeLPA": 42,
+      "siblings": "1 elder brother & 1 elder sister",
+      "familyValues": "Liberal",
+      "languagesKnown": [
+        "English",
+        "Marathi"
+      ],
+      "religion": "No Religion",
+      "caste": "Open to All",
+      "openToRelocate": "Yes",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Occasionally",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Gourmet Cooking",
+        "Playing Tennis",
+        "Astronomy"
+      ],
+      "interests": [
+        "Tech & Gadgets",
+        "Finance & Investing"
+      ],
+      "personalityType": "INFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Seeking a life partner who values career and family",
+      "photoUrl": "https://randomuser.me/api/portraits/women/52.jpg",
+      "preferredCities": [
+        "Hyderabad",
+        "Pune"
+      ],
+      "preferredAgeMin": 30,
+      "preferredAgeMax": 37,
+      "preferredEducation": "Doctorate",
+      "preferredProfession": [
+        "Finance Professional",
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "No Religion",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Non-Vegetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-108",
+      "firstName": "Tanya",
+      "lastName": "Trivedi",
+      "gender": "Female",
+      "dob": "1994-12-14",
+      "age": 32,
+      "height": 161,
+      "country": "India",
+      "city": "Gurgaon",
+      "email": "tanya.trivedi@example.com",
+      "phone": "+91 95597 40885",
+      "undergradCollege": "IIT Bombay",
+      "degree": "B.Arch",
+      "company": "PwC",
+      "designation": "Senior Financial Analyst",
+      "incomeLPA": 38,
+      "siblings": "1 younger brother",
+      "familyValues": "Moderate",
+      "languagesKnown": [
+        "Bengali"
+      ],
+      "religion": "Parsi",
+      "caste": "Parsi",
+      "openToRelocate": "No",
+      "openToPets": true,
+      "wantChildren": "Undecided",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Hiking & Trekking",
+        "Playing Tennis",
+        "Photography"
+      ],
+      "interests": [
+        "Astrophysics"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "Hybrid",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/53.jpg",
+      "preferredCities": [
+        "Gurgaon",
+        "Ahmedabad"
+      ],
+      "preferredAgeMin": 31,
+      "preferredAgeMax": 38,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Doctor",
+        "Management Consultant",
+        "Product Manager"
+      ],
+      "preferredReligion": [
+        "Parsi",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegan"
+      ],
+      "status": "Match Review"
+    },
+    {
+      "id": "cust-109",
+      "firstName": "Jaspreet",
+      "lastName": "Reddy",
+      "gender": "Female",
+      "dob": "1989-09-28",
+      "age": 37,
+      "height": 154,
+      "country": "India",
+      "city": "Chennai",
+      "email": "jaspreet.reddy@example.com",
+      "phone": "+91 91589 38354",
+      "undergradCollege": "BITS Pilani",
+      "degree": "MBA in Finance",
+      "company": "Razorpay",
+      "designation": "Engineering Manager",
+      "incomeLPA": 50,
+      "siblings": "1 younger brother",
+      "familyValues": "Orthodox",
+      "languagesKnown": [
+        "Kannada"
+      ],
+      "religion": "Muslim",
+      "caste": "Open to All",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "No",
+      "smoking": "Occasionally",
+      "drinking": "Socially",
+      "dietPreference": "Vegan",
+      "hobbies": [
+        "Yoga & Meditation"
+      ],
+      "interests": [
+        "Sustainability",
+        "Finance & Investing",
+        "Food & Dining",
+        "Astrophysics"
+      ],
+      "personalityType": "ESFJ",
+      "workStyle": "Remote",
+      "relationshipGoals": "Looking for a companion to build a stable future",
+      "photoUrl": "https://randomuser.me/api/portraits/women/54.jpg",
+      "preferredCities": [
+        "Chennai",
+        "Chennai"
+      ],
+      "preferredAgeMin": 36,
+      "preferredAgeMax": 43,
+      "preferredEducation": "Any",
+      "preferredProfession": [
+        "Lawyer",
+        "Doctor",
+        "Management Consultant"
+      ],
+      "preferredReligion": [
+        "Muslim",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Eggetarian"
+      ],
+      "status": "Profile Verified"
+    },
+    {
+      "id": "cust-110",
+      "firstName": "Gauri",
+      "lastName": "Jadhav",
+      "gender": "Female",
+      "dob": "1996-04-09",
+      "age": 30,
+      "height": 166,
+      "country": "India",
+      "city": "Mumbai",
+      "email": "gauri.jadhav@example.com",
+      "phone": "+91 98906 57242",
+      "undergradCollege": "National Law School (NLSIU)",
+      "degree": "MBA in Marketing",
+      "company": "Infosys",
+      "designation": "Tech Lead",
+      "incomeLPA": 37,
+      "siblings": "1 younger sister",
+      "familyValues": "Conservative",
+      "languagesKnown": [
+        "Hindi",
+        "Bengali"
+      ],
+      "religion": "Christian",
+      "caste": "Roman Catholic",
+      "openToRelocate": "Depends",
+      "openToPets": false,
+      "wantChildren": "Yes",
+      "smoking": "Never",
+      "drinking": "Regularly",
+      "dietPreference": "Non-Vegetarian",
+      "hobbies": [
+        "Astronomy",
+        "Reading History",
+        "Playing Keyboard",
+        "Playing Tennis"
+      ],
+      "interests": [
+        "Self-improvement",
+        "Art & Culture"
+      ],
+      "personalityType": "ENTJ",
+      "workStyle": "On-site",
+      "relationshipGoals": "Looking for marriage within 1-2 years",
+      "photoUrl": "https://randomuser.me/api/portraits/women/55.jpg",
+      "preferredCities": [
+        "Mumbai",
+        "Noida"
+      ],
+      "preferredAgeMin": 29,
+      "preferredAgeMax": 36,
+      "preferredEducation": "Undergraduate",
+      "preferredProfession": [
+        "Doctor"
+      ],
+      "preferredReligion": [
+        "Christian",
+        "No Religion"
+      ],
+      "preferredLifestyle": [
+        "Vegetarian"
+      ],
+      "status": "Meeting Scheduled"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "customerId": "cust-1",
+      "content": "Client prefers tech entrepreneur partners in Bangalore or Mumbai.",
+      "timestamp": "2026-06-05T19:30:35.087Z",
+      "author": "Matchmaker Admin"
+    },
+    {
+      "id": "note-2",
+      "customerId": "cust-1",
+      "content": "Family meeting scheduled for next Sunday. Need to prepare recommendations package.",
+      "timestamp": "2026-06-06T19:30:35.098Z",
+      "author": "Matchmaker Admin"
+    },
+    {
+      "id": "note-3",
+      "customerId": "cust-2",
+      "content": "Open to relocation after marriage. Values career growth and work-life balance.",
+      "timestamp": "2026-06-04T19:30:35.098Z",
+      "author": "Matchmaker Admin"
+    }
+  ],
+  "introductions": [
+    {
+      "id": "f1de3f91-72ad-4ee7-97df-96946074a266",
+      "customerId": "cust-43",
+      "matchCustomerId": "cust-96",
+      "compatibilityScore": 78,
+      "aiExplanation": "Moderate Compatibility (78%). Aligned on family values (Liberal) and core lifestyle preferences. Both express openness or flexibility regarding relocation.",
+      "aiIntroduction": "Hi Vivek,\n\nI hope you are doing well. I would like to introduce you to Shalini Bhatt, a candidate we recently reviewed for you.\n\nShalini is a 28-year-old Architect currently working at Meta in Mumbai, earning 36 LPA. Standing 5.2 ft, shalini comes from a moderate Buddhist family and values family connections, holds a degree from NIT Trichy, and enjoys Hiking & Trekking in their free time.\n\nBased on your profile and preferred preferences, we believe Shalini's career path, lifestyle, and values represent a very strong match for you. Please let me know if you would like me to share more details or coordinate an introduction call.\n\nWarm regards,\nYour Relationship Manager",
+      "sentAt": "2026-06-06T19:38:58.628Z",
+      "status": "Sent"
+    }
+  ]
+}
